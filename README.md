@@ -133,7 +133,24 @@ Run on an aaPanel 7.x server with the API on and the test host on the allow list
 Build and test with the .NET 8 SDK (warnings are errors). See `rules/` for the conventions and `CONTRIBUTING.md` for the
 workflow. The tests run against a fake aaPanel (`tests/.../Support/FakeAaPanel.cs`) and never touch the network.
 
+## Marketplace listing
+
+The cover and three screenshots are in `screenshots/` (1600 by 1000, WebP) and ship in the package; their editable SVG
+sources are in `design/`. They are mockups of this plugin's own Hostpanel screens: the order to website flow, the server
+settings and the accounts list. Only generic example data is shown.
+
 ## Brand assets
 
-The marketplace listing needs a cover and screenshots in `screenshots/` (WebP) with their SVG sources in `design/`, as the
-release workflow packs them. They are not in this repository yet.
+aaPanel publishes no brand or press page, so the images are the vendor's own, unaltered, taken from its website:
+
+- The logo in `design/` (the wordmark, 293 by 60 pixels) is `https://www.aapanel.com/forum/assets/logo-kr3kouky.png`, served
+  on the vendor's forum (`https://www.aapanel.com/forum/`). The design sources embed the exact bytes of that file as a
+  base64 data URI in an `<image>`.
+- The plugin icon (`assets/icon.png`, 48 by 48 pixels) is the 48 by 48 frame of the vendor's favicon,
+  `https://www.aapanel.com/favicon.ico`, extracted pixel for pixel and saved as PNG. The favicon on the forum,
+  `https://www.aapanel.com/forum/assets/favicon-xmv6bt7m.png`, is 64 by 55 and not square, so it is not used.
+
+Nothing is redrawn, recolored or resized. The cover and the screenshots are rendered from the design sources at 1600 by 1000.
+`BrandAssetsTests` pins the SHA-256 of the icon and of the logo bytes inside each design source. The aaPanel name and logo
+belong to their owner and are used here only to identify the panel this plugin connects to; they are not licensed under this
+repository's license.
