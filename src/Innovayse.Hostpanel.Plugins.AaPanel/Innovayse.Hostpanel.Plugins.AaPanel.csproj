@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Innovayse.Hostpanel.Plugins.AaPanel</AssemblyName>
+    <RootNamespace>Innovayse.Hostpanel.Plugins.AaPanel</RootNamespace>
+    <Version>1.0.0</Version>
+    <Description>aaPanel provisioning plugin for Hostpanel: create, suspend, unsuspend and terminate websites, change the PHP version and the FTP password, list websites and the PHP versions, and test the connection.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- ExcludeAssets="runtime" keeps the SDK assembly out of the plugin's own output: the host already loads it, and a
+         second copy breaks every cast (the host refuses such a package). -->
+    <PackageReference Include="Hostpanel.Sdk" ExcludeAssets="runtime" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="plugin.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="assets/icon.svg" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleToAttribute">
+      <_Parameter1>Innovayse.Hostpanel.Plugins.AaPanel.Tests</_Parameter1>
+    </AssemblyAttribute>
+  </ItemGroup>
+</Project>
