@@ -9,7 +9,7 @@
   "category": "Hosting / Provisioning",
   "color": "#20a53a",
   "tags": ["hosting", "provisioning", "control-panel", "aapanel", "php"],
-  "icon": "assets/icon.svg",
+  "icon": "assets/icon.png",
   "entryPoint": "Innovayse.Hostpanel.Plugins.AaPanel.Application.AaPanelProvisioningProvider",
   "sdkVersion": "1.0",
   "license": "Proprietary",

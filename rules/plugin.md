@@ -33,9 +33,9 @@ creates the plugin and the plugin has to compose itself. `Architecture/LayerDepe
 ## The package
 
 The manifest and the icon live in the project folder, not at the repository root: `src/Innovayse.Hostpanel.Plugins.AaPanel/plugin.json`
-and `src/Innovayse.Hostpanel.Plugins.AaPanel/assets/icon.svg`. `release.yml` stages the package folder from there, with exactly
+and `src/Innovayse.Hostpanel.Plugins.AaPanel/assets/icon.png`. `release.yml` stages the package folder from there, with exactly
 these entries: the plugin assembly, `plugin.json`, `CHANGELOG.md` (the marketplace reads the release notes of the version from it),
-`assets/icon.svg`, `screenshots/` and `LICENSE`. Never copy the whole build output: it holds the SDK and `Microsoft.Extensions.*`
+`assets/icon.png`, `screenshots/` and `LICENSE`. Never copy the whole build output: it holds the SDK and `Microsoft.Extensions.*`
 assemblies the host already provides and refuses.
 
 ## The manifest (`plugin.json`)
